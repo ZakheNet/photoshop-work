@@ -1,0 +1,23 @@
+*{padding: 0;box-sizing: border-box;margin: 0;}
+
+body{font-family: Arial;background: linear-gradient(darkred,red);min-height: 100vh;}
+
+footer{padding: 0.4rem;text-align: center;}
+main{display: flex;flex-direction: column;align-items: center;width: 100vw;}
+.photoshop{background: rgba(0, 0, 0, 0.4);min-height: fit-content;padding:  1rem;margin: 0rem min(2rem,1.5vw) 1rem;border-radius: 1.5rem;box-shadow: 0rem 0rem 0.4rem red;min-height: 80vh;font-family:helsinki,arial;display: flex;flex-direction: column;align-items: center;width: 97%;}
+.mainTittle{margin-bottom: 1rem;font-size: min(6vw,1.7rem);}
+
+.explain{margin-bottom: 2rem;font-size: min(1.3rem,4vw);max-width: 45ch;color: whitesmoke;text-align: center;}
+.photoshop article{background: rgba(94, 94, 94, 0.2);padding: 2rem;border-radius: 2rem;margin-bottom: 2rem;display: flex;flex-direction: column;align-items: center;}
+
+.mainTittle{color: white;text-align: center;margin-top: 1rem;}
+
+.dualPics{}
+img{width: min(70vw,20rem);margin: 0.4rem;}
+
+.beforeAfter{}
+
+.theEnd{background: rgba(190, 43, 43, 0.445);border: 0;margin: 0.6rem;font-size: 1.4rem;text-decoration: none;color: rgb(255, 255, 255);padding: 0.6rem 2rem;border-radius: 0.4rem;font-family: arial;font-weight: bold;padding: 0.45rem 4rem;}
+
+.theEnd:hover{cursor: pointer;}
+
